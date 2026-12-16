@@ -1,0 +1,6 @@
+{
+  "name": "Horizonte Azul Viagens",
+  "description": "Agência de viagens com parcelamento facilitado no boleto, roteiros personalizados e suporte 24 horas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
